@@ -1,5 +1,9 @@
 # SoftPull
 
+<p align="center">
+  <img src="assets/softpull-mark.svg" alt="SoftPull logo: a controller trigger with resistance disabled" width="112">
+</p>
+
 SoftPull is a Windows utility that disables adaptive trigger resistance on supported controllers, giving the triggers a normal, consistent pull while gaming on PC.
 
 ## Download
